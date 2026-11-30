@@ -1,0 +1,176 @@
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #eee8df;
+    color: #211b19;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* CABECERA */
+
+header {
+    background-color: #171312;
+    color: #eee8df;
+    text-align: center;
+    padding: 45px 20px 30px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    letter-spacing: 8px;
+    color: #c99e9d;
+}
+
+header p {
+    font-style: italic;
+    margin: 5px 0 30px;
+    color: #d7c7bd;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c99e9d;
+}
+
+/* SECCIONES */
+
+section {
+    padding: 65px 12%;
+    border-bottom: 1px solid #d5c9bd;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #783f43;
+    margin-bottom: 25px;
+}
+
+section h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #783f43;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 15px;
+    margin-bottom: 18px;
+    color: #514842;
+    text-align: justify;
+}
+
+/* IMÁGENES */
+
+section img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border-radius: 4px;
+    filter: brightness(85%);
+    transition: 0.4s;
+}
+
+section img:hover {
+    filter: brightness(100%);
+    transform: scale(1.01);
+}
+
+/* LISTAS */
+
+ul, ol {
+    padding-left: 30px;
+    margin-top: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+    color: #514842;
+}
+
+/* ENLACES */
+
+section a {
+    display: inline-block;
+    color: #783f43;
+    margin-top: 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #783f43;
+    transition: 0.3s;
+}
+
+section a:hover {
+    color: #b36e70;
+    border-color: #b36e70;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #171312;
+    color: #eee8df;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin: 7px;
+    font-size: 12px;
+}
+
+footer p:first-child {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 5px;
+    color: #c99e9d;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+}
